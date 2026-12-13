@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Стекло: полупрозрачная заливка, тонкая светлая рамка и блик сверху.
+     Цвет стекла: startColor/endColor. Закругление: radius -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#33FFFFFF"
+                android:startColor="#663E5BB8"
+                android:type="linear" />
+            <corners android:radius="30dp" />
+            <stroke android:width="1.5dp" android:color="#88FFFFFF" />
+        </shape>
+    </item>
+    <item
+        android:height="46dp"
+        android:gravity="top"
+        android:left="3dp"
+        android:right="3dp"
+        android:top="3dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#00FFFFFF"
+                android:startColor="#44FFFFFF"
+                android:type="linear" />
+            <corners
+                android:bottomLeftRadius="24dp"
+                android:bottomRightRadius="24dp"
+                android:topLeftRadius="27dp"
+                android:topRightRadius="27dp" />
+        </shape>
+    </item>
+</layer-list>
